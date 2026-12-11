@@ -1,17 +1,18 @@
 # Super Robot Wars K — English Fan Translation
 
-An unofficial, free English fan translation of **Super Robot Wars K** for the Nintendo DS, presented by **Gyasuke & Wakabayashy Workshop**.
+An unofficial, free English fan translation of **Super Robot Wars K** for the Nintendo DS, presented by **Gyasuke**.
+
+**AI-assisted project:** This project makes use of artificial intelligence (AI) in translation, editorial and terminology review, ROM hacking, and tool development. The use of AI is disclosed for transparency. The translation remains under review, and community testing and feedback help identify and correct errors.
 
 The translation is distributed through an **offline HTML patcher**. No game ROM is included: you must supply your own clean Japanese game dump.
 
-**Patch version:** 0.9.2F (V99)  
-**Last updated:** November 27, 2026  
-**Language:** English  
-**Status:** V99 passed static verification. The affected animation still needs an in-game check.
+**Version:** 0.9.2F (V99)  
+**Release:** Public hotfix; ongoing maintenance  
+**Supported edition:** Original Japanese Nintendo DS release  
+**Translation language:** English  
+**Patcher interface language:** English.
 
-## Original game bug fixed in 0.9.2F
-
-In one battle pose, an arm segment was drawn over the mecha's chest, making it look as though an extra arm was coming out of the torso. We reproduced the pose from the clean Japanese ROM and confirmed that it used the same sprite order as V97. V98 moved the main arm segment behind the torso. V99 corrected the draw order of the three remaining pieces that still overlapped the chest. The reconstructed pose preserves the original silhouette.
+**Required file:** a clean, unmodified Japanese `.nds` ROM matching one of the verified sources below.
 
 ## What's included
 
@@ -22,48 +23,44 @@ In one battle pose, an arm segment was drawn over the mecha's chest, making it l
 - Expanded English names and descriptions for **35 pilot skills** and **80 special mecha systems/abilities**.
 - Expanded descriptions for **all 35 Spirit Commands**, while retaining their existing names, costs, icons and order.
 - One-byte storage for compatible characters in all **210 battle-text banks**, reducing the space required by the battle-text data.
-- A sequential editorial pass through all **210 battle-text banks / 20,994 entries**, with contextual revisions, punctuation and reflow based on the Japanese dialogue. The latest editorial pass preserves the original line structure rather than targeting three-line expansions.
-- Preserved battle controls and speaker assignments, repaired auxiliary speaker pointers, and restored **49 missing dynamic-name commands** during the V78 editorial pass. V95 additionally restores a missing dynamic-name call in Chaser Combo.
+- Editorial review of 20,994 entries in all 210 combat banks, preserving the original line structure and dynamic controls.
+- Repaired auxiliary speaker pointers for support attacks and restored 49 missing dynamic-name commands in V78; V95 restores a missing dynamic-name call in Chaser Combo.
 - Earlier dialogue, character-name, shop, Pair Up, save-screen and chapter-title punctuation corrections.
 - Earlier P19 safety adjustments for dynamic markers across **495 story dialogue boxes in 48 banks**.
 - English labels for **87 terrain and location types across 227 records**, with compact forms where space remains limited.
 - Earlier repairs to **18 battle-effect labels**, plus an adjusted Sortie Will heading.
 - An ending graphic reading **“Thanks for playing”** on its first line.
-- Corrected support-attack speaker selection, including the reported King Gainer and Stargazer cases.
-- A corrected workshop logo and an offline English patcher interface. Your ROM is processed locally; it does not need to be uploaded to a server.
+- Corrected support-attack speaker selection, including King Gainer and Stargazer.
+- An offline English patcher interface. Your ROM is processed locally; it does not need to be uploaded to a server.
 
 **Note:** More compact names and some short interface labels remain where a full spelling would overflow the actual on-screen field. The one-byte encoding does not remove screen-width limits.
 
-## Changes through 0.9.2 (V95)
+## What's new in 0.9.2F
 
-This cumulative update incorporates the work through ASCII V95:
+- V96 corrects Gadved, Kizz Munt, Zonnet and related location labels, the Chaser Combo hyphen, the remaining Unit Bonus and Weapon Bonus options, and selected range and EN labels.
+- V97 revises the Steel Jeeg activation graphic (Bronze Bell Power) and Angelica's attack reticle lettering.
+- V98–V99 correct the drawing order of an arm in a battle pose that was also defective in the Japanese game. The reconstructed pose has passed static checks; the full animation still needs in-game verification.
 
-- **Combat engine (V41–V54):** moved away from experimental three-line expansions and repaired auxiliary battle-bank pointers responsible for incorrect support speakers, including the unexpected Kira portrait and empty dialogue box. Confirmed repeated successful support attacks with King Gainer and Stargazer on V54.
-- **Battle dialogue (V55–V78):** completed the sequential editorial pass through the battle archive, restoring context, improving wording and punctuation, and preserving Japanese line counts and dynamic controls in the revised entries. V78 restored 49 previously missing dynamic-name commands.
-- **Names and interface (V79–V86):** reviewed pilot, unit and weapon labels; corrected Favorite Series titles, keyboard buttons, Spirit menu labels, Groovine Buster, Suspage, and selected story dialogue. Shortened Daiya's Mother to Daiya's Mom and the affected Demon Beast battle-preview label to D. Beast. Corrected the Critical! graphic's map data.
-- **List alignment and terrain (V87–V90):** adjusted the left margin of unit, pilot and weapon names; restored Unit Status and Pilot Status; standardized terrain abbreviations to A/L/W/S and terminology to Land and Water. Expanded selected Missile labels and corrected Athrun and Diana A dialogue references.
-- **Deployment and system menus (V91–V92):** removed overlapping fragments beneath deployment labels; aligned Change BGM; corrected Shop headings, including Sell Parts; separated Stats and Now in Skill Parts.
-- **Name entry (V93):** restored the original spacing of selectable characters in the rename keyboard without changing the side buttons or other interface text.
-- **Chapter 5–6 feedback (V94):** corrected Gadved and Bachclone in story dialogue; adjusted Type and Terr field widths and the Hero Unit heading in Save Data.
-- **Chaser Combo (V95):** restored Mist's missing response using Angelica's saved name ("Angelica!" with the default name). Verified the affected attack sequence in melonDS 1.1.
+### Earlier improvements retained from 0.9.2 (V95)
 
-## What’s new in 0.9.2F (V96–V99)
-
-- **V96:** corrected the Gadved nameplate, standardized Kizz Munt and Zonnet, and updated the Bachclone and Zonnet location labels. Fixed the hyphen in “top-class” during Chaser Combo. Translated the remaining Unit Bonus and Weapon Bonus options, updated the Range heading to Rng, and adjusted the EN label in Unit Upgrades.
-- **V97:** updated Steel Jeeg's activation label to “Bronze Bell Power” and redrew it to fit the available width. Corrected the central reticle label in Angelica's attack from “SCHEISSE” to “SCHIEẞ”.
-- **V98–V99:** corrected the sprite order in the affected battle pose from the original game.
+- V41–V54: repaired auxiliary combat-bank pointers responsible for incorrect support speakers and empty dialogue, including the Kira portrait regression.
+- V55–V78: contextual editorial pass through the battle archive; preserved Japanese line structure and restored dynamic-name controls.
+- V79–V86: revised pilot, unit and weapon labels, Favorite Series titles, keyboard buttons, Spirit menus, Groovine Buster, Suspage and story text; compacted labels that overflowed and corrected the Critical! graphic data.
+- V87–V90: improved list margins, restored Unit Status and Pilot Status, and standardized terrain labels to A/L/W/S and Land/Water.
+- V91–V93: deployment labels, Change BGM, Shop and Skill Parts layout, and original selectable-character spacing on the rename screen.
+- V94–V95: Chapter 5–6 feedback, Gadved and Bachclone, Type/Terr/Save Data headings and the missing Mist response in Chaser Combo.
 
 ## Installation
 
 1. **Back up** your original Japanese `.nds` file and any existing `.sav` file.
-2. Download the offline HTML patcher
+2. Download the **0.9.2F** offline HTML patcher.
 3. Open the `.html` file in a compatible browser on your computer or Android device.
 4. Select your **clean, unmodified Japanese Super Robot Wars K ROM** (`.nds`).
 5. Use the patcher's **Verify ROM and apply patch** option.
 6. Save the generated English-patched `.nds` file and open it in your compatible emulator or on your own hardware.
 7. To continue an existing save, keep a backup. Where required by your emulator or flashcart, make sure the `.nds` and `.sav` files share the same base filename.
 
-**Important:** The patcher is cumulative. Always start from the original Japanese ROM; **do not apply it over a previously patched ROM from any earlier release**. Do not combine different patch versions.
+**Important:** The patcher is cumulative. Always start from the original Japanese ROM; **do not apply it over any previously patched ROM, including earlier releases**. Do not combine different patch versions.
 
 ### Required ROM
 
@@ -91,59 +88,37 @@ These two verified Japanese dumps differ only in reserved header areas (`0x378�
 
 | Property | Value |
 | --- | --- |
-| Output filename | `Super_Robot_Wars_K_EN_V99_TEST.nds` |
+| Suggested filename | `Super_Robot_Wars_K_EN_V99_TEST.nds` |
 | Size | `64,871,340` bytes |
 | CRC32 | `7A9C3F5C` |
 | SHA-256 | `5dcd72c1a59e10f608d1e15c99a1af5575331707b1fb896ee967eba8955cca93` |
 
-## Testing and project status
+The suggested filename is only a label; the SHA-256 identifies the expected patched ROM. The patcher was independently checked to reproduce this output byte for byte from the verified Japanese source.
 
-**Full-playthrough tester: Ziegfried**
+## Compatibility and testing
 
-Ziegfried completed an earlier build of the translation, taking these routes:
+**Full-playthrough tester: Ziegfried.** An earlier build was completed via Berlin, Build Base, Archangel and Tatsumiya Island. This does not certify every route or later change.
 
-- Berlin
-- Build Base
-- Archangel
-- Tatsumiya Island
+- V54: repeated support attacks with King Gainer and Stargazer were reported successful after the speaker-pointer fix.
+- V78: structural audit of 210 banks and 20,994 entries.
+- V80–V93: targeted melonDS 1.1 checks of menus, lists, deployment, terrain and rename-screen spacing.
+- V95: the affected Chaser Combo sequence was reproduced in melonDS 1.1; Mist's response appeared with the correct portrait and the attack continued. Python and JavaScript reconstructions matched.
+- V96–V99: reconstruction and graphical checks passed; the revised bonus menus and affected animations still need targeted gameplay verification.
 
-Many thanks to Ziegfried for completing a playthrough and helping test the translation. Other testers have worked on other routes. The latest builds, alternate routes and optional events still need broader playthrough testing.
-
-### Validation of the latest changes
-
-- **V38:** the project owner confirmed successful attacks with King Gainer and Murasame Liger.
-- **V54:** repeated King Gainer and Stargazer support tests were reported successful after the auxiliary-pointer repair.
-- **V78:** all 210 banks and 20,994 battle entries were structurally audited; auxiliary speaker references and restored dynamic-name commands were checked.
-- **V80–V93:** targeted melonDS 1.1 checks covered Spirit menu labels, unit/pilot/weapon lists, terrain indicators, deployment commands, System, Shop, Skill Parts and name entry. The keyboard spacing was checked against the Japanese game, including ABC/Sym, Hiragana and Kanji pages.
-- **V94:** the story corrections passed decoding checks; visual confirmation of Type, Terr and Hero Unit adjustments is still pending.
-- **V95:** melonDS 1.1 reproduced the Chaser Combo sequence from the tester's battery save. Mist's restored response displayed with the correct portrait, and the attack animation continued. The V95 patch was independently reconstructed using Python and JavaScript.
-
-- **V96:** the rebuilt patch passed reconstruction checks. Visual checks of the updated bonus menus remain pending.
-- **V97:** both updated graphics were inspected after decoding. Their in-game animations still need visual confirmation.
-- **V99:** the patcher reproduced the expected ROM byte for byte. The reconstructed pose differed from the supplied reference by 7 visible pixels, down from 101 in V98, using a tolerance of two RGB levels. The animation still needs an in-game check.
-
-Full-playthrough coverage applies to the earlier build described above. Please continue to test different routes, support combinations, dynamic names, battle transitions and menu screens.
+Development and tester feedback continue beyond V99; these builds are not presented here as new public releases.
 
 ## Known limitations and bug reports
 
-- Some interface labels and names remain abbreviated because of their available pixel width.
-- The small Spirit indicators below Sup retain single-letter labels; the proposed two-letter layout is not yet validated.
-- Some earlier graphical fixes, including Critical! during live combat and specific nameplates, still require targeted regression checks. The earlier wedding-title layout report also remains open for verification.
-- The full editorial and visual review of every battle and route is not yet certified.
-- Untested routes, optional scenes, save states and different emulators or hardware configurations can reveal additional problems. Back up battery saves before upgrading; emulator save states may not be compatible across builds or emulator versions.
+- Some names and interface labels remain abbreviated to fit the game's pixel-width limits.
+- The small Spirit indicators retain single-letter labels; a two-letter layout has not been validated.
+- Some graphical fixes and nameplates still need targeted in-game checks, including the earlier wedding-title report and Critical! in live combat.
+- Alternate routes, hidden events, battle combinations and hardware configurations have not all been exhaustively tested. Save states may not be compatible across builds.
 
-If you encounter a crash, clipped text, a broken portrait, missing dialogue or an interface issue, please open an issue in the GitLab project and include, if possible:
-
-- The **patch version (0.9.2F / V99)** and your emulator or hardware.
-- The **chapter, route, unit and action** involved (attack, counterattack, support, defense, etc.).
-- The **last visible dialogue line** or a description of the affected screen.
-- A screenshot or short video; for a crash, a diagnostic dump may also help.
-
-Please back up your save before investigating an issue. **Do not upload copyrighted ROMs** in bug reports.
+When reporting an issue, include the patch version, emulator or console, chapter, route, affected unit or action, and steps to reproduce it. A screenshot, video or relevant battery save is useful. Back up your save before reproducing the issue. **Do not include ROM or BIOS files in bug reports.**
 
 ## Credits
 
-- **Project and patch presentation:** Gyasuke & Wakabayashy Workshop
+**Project presentation and coordination:** Gyasuke.
 
 ### Testers
 
@@ -151,12 +126,12 @@ Please back up your save before investigating an issue. **Do not upload copyrigh
 - **Maxcore**
 - **Rowlet3196**
 - **FeatheredFaye**
-- **Ziegfried** — Completed a full playthrough covering the Berlin, Build Base, Archangel and Tatsumiya Island routes.
 - **FieryBlitz** — Detailed interface feedback, consistency checks and bug reports.
+- **Ziegfried** — Completed a full playthrough covering the Berlin, Build Base, Archangel and Tatsumiya Island routes.
 
 A huge thank you to all testers for their time, dedication, feedback and bug reports. Your help locating graphical issues, dialogue problems, crashes and hardware-specific behavior has been essential to improving this translation.
 
-## Legal notice and distribution
+## Distribution
 
 This is an **unofficial, non-commercial fan translation**. It is not affiliated with, sponsored by or endorsed by Bandai Namco or the original rights holders. All original game content, trademarks and characters remain the property of their respective owners.
 
