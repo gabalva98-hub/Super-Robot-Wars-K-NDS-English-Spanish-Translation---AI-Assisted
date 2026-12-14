@@ -6,6 +6,8 @@ An unofficial, free English fan translation of **Super Robot Wars K** for the Ni
 
 The translation is distributed through an **offline HTML patcher**. No game ROM is included: you must supply your own clean Japanese game dump.
 
+**IMPORTANT — Browser compatibility:** The HTML patcher may not work correctly in some browsers, such as **Brave**. To avoid patching issues, the latest version of **Microsoft Edge or Google Chrome** is strongly recommended.
+
 **Version:** 0.9.2F (V99)  
 **Release:** Public hotfix; ongoing maintenance  
 **Supported edition:** Original Japanese Nintendo DS release  
