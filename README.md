@@ -24,6 +24,14 @@ The translation is distributed as a **ZIP package in the Releases section**, con
 
 **Optional features (experimental):** Custom vocal or instrumental battle music (direct MP3/WAV import or prepared KBGM ZIP) and battle animation acceleration by holding A. Both are independent, disabled by default and available in either translation.
 
+## Screenshots
+
+Actual melonDS 1.1 screenshots of version 0.9.3, captured at the native Nintendo DS resolution (256 × 192 per screen). Both game builds match the documented SHA-256 checksums. The in-game menus are in English in both editions.
+
+| Title screen | English story dialogue | Latin American Spanish story dialogue |
+| --- | --- | --- |
+| ![Title screen](screenshots/title.png) | ![English dialogue](screenshots/story-en.png) | ![Spanish dialogue](screenshots/story-es.png) |
+
 ## What's included
 
 - Complete story and combat dialogue translation in English and Latin American Spanish. Both editions retain the English in-game interface, including menus and gameplay labels.

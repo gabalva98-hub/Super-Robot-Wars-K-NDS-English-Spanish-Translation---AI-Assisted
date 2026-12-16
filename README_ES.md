@@ -24,6 +24,14 @@ La traducción se distribuye en un **paquete ZIP en la sección Releases**, que 
 
 **Funciones opcionales (experimentales):** Música de combate vocal o instrumental personalizada (importación directa de MP3/WAV o ZIP KBGM preparado) y aceleración de animaciones al mantener A. Ambas son independientes, están desactivadas por defecto y funcionan con las dos traducciones.
 
+## Capturas de pantalla
+
+Capturas reales de la versión 0.9.3 en melonDS 1.1, a la resolución nativa de Nintendo DS (256 × 192 por pantalla). Las dos versiones del juego coinciden con los SHA-256 documentados. Los menús del juego están en inglés en ambas ediciones.
+
+| Pantalla de título | Diálogo en inglés | Diálogo en español latinoamericano |
+| --- | --- | --- |
+| ![Pantalla de título](screenshots/title.png) | ![Diálogo en inglés](screenshots/story-en.png) | ![Diálogo en español](screenshots/story-es.png) |
+
 ## Contenido del parche
 
 - Traducción completa de la historia y los diálogos de combate al inglés y al español latinoamericano. Ambas ediciones conservan la interfaz del juego en inglés, incluidos los menús y los indicadores de jugabilidad.
