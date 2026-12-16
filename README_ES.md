@@ -1,5 +1,9 @@
 # Super Robot Wars K — Traducción al inglés y al español latinoamericano
 
+[Publicación 0.9.3](https://github.com/gabalva98-hub/Super-Robot-Wars-K-NDS-English-Spanish-Translation---AI-Assisted/releases/tag/0.9.3) · [Estado de todos los proyectos](https://github.com/gabalva98-hub/My-projects-status)
+
+**0.9.3** incluye la historia y los diálogos de combate en inglés y español latinoamericano. Los menús del juego están en inglés. La música personalizada y la aceleración de combate son opcionales.
+
 [English](README.md) | **Español (Latinoamérica)**
 
 Traducción no oficial y gratuita de **Super Robot Wars K** para Nintendo DS, presentada por **Gyasuke** (Gyasuke & Wakabayashy Workshop). Elige entre las ediciones en inglés y español latinoamericano mediante un único parcheador que funciona sin conexión a internet.
